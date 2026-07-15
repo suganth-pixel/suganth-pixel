@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hi 👋 I'm Suganthan Thirumalaisamy
 
-<!--
-**suganth-pixel/suganth-pixel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Lead Data Engineer | ETL Consultant | Data Warehouse Specialist
 
-Here are some ideas to get you started:
+💼 13+ Years of Experience in Data Engineering & ETL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently working as Lead Development at Standard Chartered with extensive experience in enterprise data warehousing, ETL development, and banking solutions.
+
+### 🚀 Skills
+
+- IBM DataStage
+- SQL & PL/SQL
+- Oracle
+- Teradata
+- Azure DevOps
+- Git
+- Informatica
+- Shell Scripting
+- Control-M
+- UNIX/Linux
+- Data Warehousing
+- Agile
+
+### 🌱 Currently Learning
+
+- Python
+- Apache Spark
+- Azure Data Factory
+- Microsoft Fabric
+
+### 📌 Domains
+
+- Banking
+- Financial Services
+- Data Engineering
+- Data Warehousing
+- Cloud Technologies
+
+### 📫 Contact
+
+📧 suganthan.thirumalaisamy@outlook.com
+
+---
+⭐ "Building reliable data solutions that power business decisions."
